@@ -9,7 +9,7 @@ AICT short for Applications of Information and Communication Technologies
 ## Repository Structure
 
 
-contains basic Word Processing and Visual Coding
+Contains basic Word Processing, Spreadsheets and Visual Coding
 
 
 `MS Word/` — Word processing lab tasks (includes `Lab_Task_1.pdf`: application, poster exercise, and biodata form)
