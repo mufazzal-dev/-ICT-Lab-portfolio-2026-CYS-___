@@ -3,11 +3,13 @@
 **Course**: Applications of ICT (CMPE-113L)
 
 
+**Department**: Computer Engineering
+
+
 **Roll no**: 2026-CE-56
 
 
 **Instructor**: Mam Aqsa Ilyas
-
 
 
 ## Repository Structure
@@ -26,7 +28,5 @@
 
 ## Notes
 
-Repository made public so the instructor can check
 
-
-is kept public so the instructor can review submissions directly.
+Repository is kept public so the instructor can review submissions directly.
