@@ -6,7 +6,7 @@
 **Department**: Computer Engineering
 
 
-**Roll no**: 2026-CE-56
+**Registration No**: 2026-CE-56
 
 
 **Instructor**: Mam Aqsa Ilyas
